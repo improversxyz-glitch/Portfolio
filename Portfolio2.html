@@ -1,0 +1,155 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jane Doe — Web Designer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Unbounded', sans-serif;
+      background-color: #ffffff;
+      color: #111;
+      line-height: 1.6;
+    }
+    header {
+      padding: 2rem;
+      text-align: center;
+      background-color: #f5f5f5;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      color: #666;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      background-color: #fff;
+      border-bottom: 1px solid #eee;
+      font-weight: bold;
+    }
+    nav a {
+      text-decoration: none;
+      color: #333;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #ff6b6b;
+    }
+    section {
+      padding: 4rem 2rem;
+      max-width: 960px;
+      margin: auto;
+    }
+    .about h2,
+    .projects h2,
+    .contact h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+    .about p {
+      font-size: 1.1rem;
+      max-width: 700px;
+    }
+    .project-card {
+      margin-top: 2rem;
+      border: 1px solid #eee;
+      border-radius: 12px;
+      padding: 1.5rem;
+      transition: transform 0.3s ease;
+    }
+    .project-card:hover {
+      transform: scale(1.02);
+      border-color: #ff6b6b;
+    }
+    .project-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 0.5rem;
+    }
+    .project-card p {
+      color: #555;
+    }
+    .contact form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      max-width: 600px;
+    }
+    .contact input,
+    .contact textarea {
+      padding: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    .contact button {
+      padding: 1rem;
+      border: none;
+      background-color: #ff6b6b;
+      color: white;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .contact button:hover {
+      background-color: #e55e5e;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.9rem;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Jane Doe</h1>
+    <p>Creative Web Designer crafting modern, user-friendly websites.</p>
+  </header>  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>  <section class="about" id="about">
+    <h2>About Me</h2>
+    <p>I’m a freelance web designer with a passion for clean, minimalist aesthetics and functional digital experiences. I specialize in creating responsive, SEO-friendly websites that not only look great but also perform exceptionally well across all devices.</p>
+  </section>  <section class="projects" id="projects">
+    <h2>Featured Projects</h2>
+    <div class="project-card">
+      <h3>Portfolio Website</h3>
+      <p>A sleek and modern portfolio built with HTML, CSS, and GSAP animations for a seamless UX.</p>
+    </div>
+    <div class="project-card">
+      <h3>Startup Landing Page</h3>
+      <p>A bold and responsive landing page designed for a SaaS product, optimized for conversion.</p>
+    </div>
+    <div class="project-card">
+      <h3>Blog Design</h3>
+      <p>A lightweight, content-first blog template with focus on readability and accessibility.</p>
+    </div>
+  </section>  <section class="contact" id="contact">
+    <h2>Let's Work Together</h2>
+    <form action="https://formsubmit.co/improversxyz@gmail.com" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="box">
+      <input type="hidden" name="_next" value="https://yourwebsite.com/thank-you.html">
+      <button type="submit">Send Message</button>
+    </form>
+  </section>  <footer>
+    <p>&copy; 2025 Jane Doe. All rights reserved.</p>
+  </footer>
+</body>
+</html>
